@@ -1,6 +1,6 @@
 {
-    "seq": 594,
-    "balance": 635.1922,
+    "seq": 595,
+    "balance": 640.1542,
     "history": [
         {
             "pnl": -3.92,
@@ -16538,7 +16538,7 @@
             "market_date": "2026-11-28",
             "event_slug": "highest-temperature-in-sao-paulo-on-november-28-2026",
             "entry_time": "2026-11-27T00:00:28.908682+00:00",
-            "exit_time": null,
+            "exit_time": "2026-11-29T03:29:45.774845+00:00",
             "type": "EXACT",
             "side": "NO",
             "unit": "C",
@@ -16555,11 +16555,11 @@
             "edge": 0.2035,
             "ev": 0.2324,
             "stake": 4.0,
-            "result": "OPEN",
-            "pnl": 0,
-            "fee": 0.0,
+            "result": "WIN",
+            "pnl": 0.962,
+            "fee": 0.1013,
             "forecast_day": 3,
-            "real_temp_c": null,
+            "real_temp_c": 8.3,
             "paper_execution": true,
             "paper_execution_ok": true,
             "paper_execution_reason": "filled",
@@ -16571,7 +16571,8 @@
             "slippage": 0.0,
             "fill_ratio": 1.0,
             "book_levels_used": 1,
-            "orderbook_ts": 1795737628.908476
+            "orderbook_ts": 1795737628.908476,
+            "market_yes": false
         },
         {
             "market_id": "chicago|2026-11-28|RANGE2|54-55|F_NO",
@@ -16762,7 +16763,7 @@
             "orderbook_ts": 1795885760.4835303
         }
     ],
-    "saved_at": "2026-11-28T17:09:20.921037+00:00",
+    "saved_at": "2026-11-29T03:29:45.775081+00:00",
     "created_at": "2026-06-01T00:00:00+00:00",
     "override_note": "Correcao 08/06/2026 — restaura Madrid Jun-8 perdido por override reaplicado",
     "start_balance": 200.0,
