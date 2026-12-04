@@ -1,6 +1,6 @@
 {
-    "seq": 607,
-    "balance": 642.4463,
+    "seq": 608,
+    "balance": 652.5628,
     "history": [
         {
             "pnl": -3.92,
@@ -16922,7 +16922,7 @@
             "market_date": "2026-12-03",
             "event_slug": "highest-temperature-in-nyc-on-december-3-2026",
             "entry_time": "2026-12-01T16:16:53.292751+00:00",
-            "exit_time": null,
+            "exit_time": "2026-12-04T09:09:36.576692+00:00",
             "type": "RANGE2",
             "side": "NO",
             "unit": "F",
@@ -16939,11 +16939,11 @@
             "edge": 0.1872,
             "ev": 0.2152,
             "stake": 4.0,
-            "result": "OPEN",
-            "pnl": 0,
-            "fee": 0.0,
+            "result": "WIN",
+            "pnl": 1.0256,
+            "fee": 0.1026,
             "forecast_day": 3,
-            "real_temp_c": null,
+            "real_temp_c": 11.8,
             "paper_execution": true,
             "paper_execution_ok": true,
             "paper_execution_reason": "filled",
@@ -16955,7 +16955,8 @@
             "slippage": 0.0,
             "fill_ratio": 1.0,
             "book_levels_used": 1,
-            "orderbook_ts": 1796141813.2921734
+            "orderbook_ts": 1796141813.2921734,
+            "market_yes": false
         },
         {
             "market_id": "sao-paulo|2026-12-03|EXACT|21|C_NO",
@@ -16969,7 +16970,7 @@
             "market_date": "2026-12-03",
             "event_slug": "highest-temperature-in-sao-paulo-on-december-3-2026",
             "entry_time": "2026-12-01T16:19:34.062790+00:00",
-            "exit_time": null,
+            "exit_time": "2026-12-04T09:09:36.576809+00:00",
             "type": "EXACT",
             "side": "NO",
             "unit": "C",
@@ -16986,11 +16987,11 @@
             "edge": 0.2202,
             "ev": 0.2602,
             "stake": 4.0,
-            "result": "OPEN",
-            "pnl": 0,
-            "fee": 0.0,
+            "result": "WIN",
+            "pnl": 1.0909,
+            "fee": 0.1039,
             "forecast_day": 3,
-            "real_temp_c": null,
+            "real_temp_c": 10.0,
             "paper_execution": true,
             "paper_execution_ok": true,
             "paper_execution_reason": "filled",
@@ -17002,7 +17003,8 @@
             "slippage": 0.0,
             "fill_ratio": 1.0,
             "book_levels_used": 1,
-            "orderbook_ts": 1796141974.06255
+            "orderbook_ts": 1796141974.06255,
+            "market_yes": false
         },
         {
             "market_id": "tokyo|2026-12-04|EXACT|16|C_NO",
@@ -17099,7 +17101,7 @@
             "orderbook_ts": 1796374814.4407043
         }
     ],
-    "saved_at": "2026-12-04T09:00:15.574041+00:00",
+    "saved_at": "2026-12-04T09:09:36.576881+00:00",
     "created_at": "2026-06-01T00:00:00+00:00",
     "override_note": "Correcao 08/06/2026 — restaura Madrid Jun-8 perdido por override reaplicado",
     "start_balance": 200.0,
